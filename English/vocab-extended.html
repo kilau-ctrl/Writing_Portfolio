@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extended Vocabulary - NBE Writing Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .vocab-extended-container {
+    max-width: 1200px;
+    margin: 100px auto 40px;
+    padding: 0 2.5rem;
+  }
+
+  .vocab-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .vocab-header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    letter-spacing: 0.08em;
+    color: var(--red-bright);
+    margin-bottom: 0.5rem;
+  }
+
+  .vocab-header p {
+    font-size: 1.1rem;
+    color: var(--light-gray);
+  }
+
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .vocab-card {
+    background: var(--charcoal);
+    border-left: 4px solid var(--red-bright);
+    padding: 2rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+
+  .vocab-card:hover {
+    background: var(--dark-gray);
+    box-shadow: 0 8px 24px rgba(166, 48, 48, 0.15);
+    transform: translateY(-4px);
+  }
+
+  .vocab-word {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 0.08em;
+    color: var(--red-bright);
+    margin-bottom: 0.8rem;
+  }
+
+  .vocab-definition {
+    color: var(--off-white);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .vocab-connection {
+    background: rgba(166, 48, 48, 0.1);
+    border-left: 2px solid var(--red);
+    padding: 0.8rem 1rem;
+    border-radius: 2px;
+    color: var(--cream);
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .vocab-connection::before {
+    content: '→ ';
+    color: var(--red-bright);
+    font-weight: bold;
+    margin-right: 0.3rem;
+  }
+
+  .back-link-container {
+    text-align: center;
+    margin-top: 4rem;
+    padding: 2rem 0;
+  }
+
+  .back-button {
+    display: inline-block;
+    background: var(--black);
+    color: var(--red-bright);
+    padding: 10px 20px;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--red-bright);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+  }
+
+  .back-button:hover {
+    background: var(--red-bright);
+    color: var(--black);
+    box-shadow: 0 4px 12px rgba(166, 48, 48, 0.3);
+  }
+
+  .vocab-section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+    color: var(--red-bright);
+    margin: 3rem 0 2rem 0;
+    padding-top: 2rem;
+    border-top: 2px solid var(--red);
+  }
+</style>
+</head>
+<body>
+
+<canvas id="bubble-canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ────────────────── NAVBAR ────────────────── -->
+<nav>
+  <a href="base.html" class="nav-logo">
+    NBE<span>Writing Portfolio · NBE3U</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="base.html">Home</a></li>
+    <li><a href="base.html#vocab">Back to Vocabulary</a></li>
+  </ul>
+</nav>
+
+<!-- ────────────────── MAIN CONTENT ────────────────── -->
+<div class="vocab-extended-container">
+  <div class="vocab-header">
+    <h1>Extended Vocabulary</h1>
+    <p>Enduring Understandings for Fire Keeper's Daughter</p>
+  </div>
+
+  <!-- INDIVIDUAL CONCEPTS -->
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="vocab-word">Relationships</div>
+      <div class="vocab-definition">Daunis balances relationships with both the Fontaine and Firekeeper families.</div>
+      <div class="vocab-connection">Family connections can be complicated by culture and history.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Identity</div>
+      <div class="vocab-definition">Daunis struggles with being both Ojibwe and white.</div>
+      <div class="vocab-connection">Identity can feel split between two worlds.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Positionality</div>
+      <div class="vocab-definition">Daunis is treated differently because she isn't an enrolled tribal member.</div>
+      <div class="vocab-connection">Status affects belonging and opportunities.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Treaty</div>
+      <div class="vocab-definition">Tribal politics and elections show Indigenous governance and rights.</div>
+      <div class="vocab-connection">Connects to Indigenous self-governance.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Inherent Rights</div>
+      <div class="vocab-definition">Community members expect safety and justice (e.g., protection of women).</div>
+      <div class="vocab-connection">Everyone deserves basic safety and dignity.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Self-Determination</div>
+      <div class="vocab-definition">Daunis chooses to stay home instead of going to university.</div>
+      <div class="vocab-connection">People make choices based on family and responsibility.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Sovereignty</div>
+      <div class="vocab-definition">The tribe runs its own elections and programs.</div>
+      <div class="vocab-connection">Indigenous communities have governing power.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Mutual Respect</div>
+      <div class="vocab-definition">Respect for Elders (like Granny June) is shown constantly.</div>
+      <div class="vocab-connection">Respect is a core cultural value.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Roles</div>
+      <div class="vocab-definition">Daunis acts as caregiver, student, and community member.</div>
+      <div class="vocab-connection">People take on multiple roles.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Responsibilities</div>
+      <div class="vocab-definition">Daunis feels responsible for her mom and family.</div>
+      <div class="vocab-connection">Responsibility can shape life decisions.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Reciprocity</div>
+      <div class="vocab-definition">Community members help each other (rides, care, support).</div>
+      <div class="vocab-connection">Giving and receiving support builds community.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Kinship</div>
+      <div class="vocab-definition">Strong extended family and community bonds are shown.</div>
+      <div class="vocab-connection">Family goes beyond just parents/siblings.</div>
+    </div>
+  </div>
+
+  <!-- NATION TO NATION DIPLOMACY SECTION -->
+  <div class="vocab-section-title">Nation to Nation Diplomacy</div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="vocab-word">Tribal Elections</div>
+      <div class="vocab-definition">Tribal elections show Indigenous governance.</div>
+      <div class="vocab-connection">Indigenous nations interact with systems of power.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Law</div>
+      <div class="vocab-definition">Tribal police and justice systems are present.</div>
+      <div class="vocab-connection">Law exists both inside and outside the community.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Building</div>
+      <div class="vocab-definition">Daunis builds connections within her community.</div>
+      <div class="vocab-connection">Identity and trust are developed over time.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Peace</div>
+      <div class="vocab-definition">Community tries to maintain balance despite conflict.</div>
+      <div class="vocab-connection">Peace requires effort and unity.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Process</div>
+      <div class="vocab-definition">Healing and justice (like "blanket party") follow cultural processes.</div>
+      <div class="vocab-connection">Different cultures have different ways of solving problems.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Viewpoint</div>
+      <div class="vocab-definition">Story is from Daunis' perspective.</div>
+      <div class="vocab-connection">Shows mixed identity and internal conflict.</div>
+    </div>
+  </div>
+
+  <!-- IDENTITY & COMPLEXITY SECTION -->
+  <div class="vocab-section-title">Identity & Complexity</div>
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="vocab-word">Accessibility</div>
+      <div class="vocab-definition">Non-enrolled members feel excluded (e.g., voting, benefits).</div>
+      <div class="vocab-connection">Access isn't equal for everyone.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Contradiction</div>
+      <div class="vocab-definition">Daunis feels she belongs but is treated like she doesn't.</div>
+      <div class="vocab-connection">Internal vs external identity conflict.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Asymmetries</div>
+      <div class="vocab-definition">Power differences between community members (enrolled vs not).</div>
+      <div class="vocab-connection">Not everyone has equal influence.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Acknowledgment</div>
+      <div class="vocab-definition">Respect and recognition of Elders and culture.</div>
+      <div class="vocab-connection">Important to honor traditions and people.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Naming</div>
+      <div class="vocab-definition">Use of Anishinaabemowin names and meanings.</div>
+      <div class="vocab-connection">Names connect to identity and culture.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Diversity</div>
+      <div class="vocab-definition">Different backgrounds within the community (Ojibwe, white, mixed).</div>
+      <div class="vocab-connection">Identity is not one-dimensional.</div>
+    </div>
+
+    <div class="vocab-card">
+      <div class="vocab-word">Affirmation</div>
+      <div class="vocab-definition">Daunis is supported by family and culture.</div>
+      <div class="vocab-connection">Community helps affirm identity.</div>
+    </div>
+  </div>
+
+  <!-- BACK LINK -->
+  <div class="back-link-container">
+    <a href="base.html#vocab" class="back-button">← Back to Main Vocabulary</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

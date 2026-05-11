@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBE Writing Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="bubble-canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ────────────────── NAVBAR ────────────────── -->
+<nav>
+  <a href="#home" class="nav-logo">
+    NBE<span>Writing Portfolio · NBE3U</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li>
+      <button>Portfolio Steps <span class="arrow">▾</span></button>
+      <div class="dropdown">
+        <a href="#step1"><span class="step-num">01</span> Organize</a>
+        <a href="#step2"><span class="step-num">02</span> Collect &amp; Extend</a>
+        <a href="#step3"><span class="step-num">03</span> Mind Map</a>
+        <a href="#step4"><span class="step-num">04</span> Creative Writing</a>
+        <a href="#step5"><span class="step-num">05</span> Reflection</a>
+      </div>
+    </li>
+    <li>
+      <button>Writing &amp; Evidence <span class="arrow">▾</span></button>
+      <div class="dropdown">
+        <a href="#quotes">Book Quotes</a>
+        <a href="#drafts">Writing Drafts</a>
+        <a href="#piece">Final Piece</a>
+        <a href="#vocab">Vocabulary</a>
+      </div>
+    </li>
+    <li><a href="#reflection">Reflection</a></li>
+  </ul>
+</nav>
+
+<!-- ────────────────── HERO ────────────────── -->
+<section id="home">
+  <div class="hero-bg">
+    <div class="hero-line"></div>
+    <div class="hero-line"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">NBE3U English · Writing Portfolio</div>
+    <h1 class="hero-title">
+      <span class="red">My</span><br>Writing<br>Portfolio
+    </h1>
+    <p class="hero-subtitle">My exploration of identity, belonging, and what it means to connect to culture.</p>
+    <p class="hero-desc">
+      Working through Fire Keeper's Daughter, I've been thinking about Indigenous identity and community—how we see ourselves versus how systems try to define us.
+    </p>
+    <a href="#step1" class="hero-cta">Explore Portfolio →</a>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ────────────────── STEP 1 ────────────────── -->
+<span class="anchor" id="step1"></span>
+<div class="section">
+  <div class="section-header">
+    <div class="step-badge">01</div>
+    <div class="section-title-group">
+      <div class="section-label">Step 1</div>
+      <div class="section-title">Getting Organized</div>
+    </div>
+  </div>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">About This Portfolio</div>
+      <p class="card-body">This is where I've collected my work for NBE3U—everything from my initial ideas to my final poem, plus my thoughts on what I learned along the way.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">My Book</div>
+      <p class="card-body"><em> Fire Keeper's Daughter</em> <br>Author : Angeline Boulley</p>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">Main Idea</div>
+      <p class="card-body"><em>Identity isn't something imposed on you—it's something you live and experience. Through Firekeeper's Daughter, I'm exploring how First Nations, Métis, and Inuit people define themselves on their own terms, not through colonial systems.</em></p>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ────────────────── STEP 2 ────────────────── -->
+<span class="anchor" id="step2"></span>
+<div class="section">
+  <div class="section-header">
+    <div class="step-badge">02</div>
+    <div class="section-title-group">
+      <div class="section-label">Step 2</div>
+      <div class="section-title">Collect &amp; Extend</div>
+    </div>
+  </div>
+
+  <!-- Vocabulary -->
+  <span class="anchor" id="vocab"></span>
+  <div class="tag">Vocabulary for Enduring Understandings</div>
+  <table class="vocab-table">
+    <thead>
+      <tr>
+        <th>Word</th>
+        <th>Definition</th>
+        <th>Connection to Text</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Relationships</td>
+        <td>Daunis balances relationships with both the Fontaine and Firekeeper families.</td>
+        <td>Family connections can be complicated by culture and history.</td>
+      </tr>
+      <tr>
+        <td>Identity</td>
+        <td>Daunis struggles with being both Ojibwe and white.</td>
+        <td>Identity can feel split between two worlds.</td>
+      </tr>
+      <tr>
+        <td>Positionality</td>
+        <td>Daunis is treated differently because she isn’t an enrolled tribal member.</td>
+        <td>Status affects belonging and opportunities.</td>
+      </tr>
+      <tr>
+        <td>Treaty</td>
+        <td>Tribal politics and elections show Indigenous governance and rights.</td>
+        <td>Connects to Indigenous self-governance.</td>
+      </tr>
+      <tr>
+        <td>Inherent Rights</td>
+        <td>Community members expect safety and justice (e.g., protection of women).</td>
+        <td>Everyone deserves basic safety and dignity.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="text-align: center; margin: 20px 0;"><a href="vocab-extended.html" style="background: var(--black); color: var(--red-bright); padding: 10px 20px; font-size: 13px; text-decoration: none; border-radius: 5px; transition: all 0.3s ease; border: 1px solid var(--red-bright); font-weight: 600; letter-spacing: 0.05em; cursor: pointer; display: inline-block;">more...</a></div>
+
+  <br><br>
+  <div class="tag">Reading Conference Notes</div>
+<div style="display:flex; gap:1.5rem; justify-content:center; align-items:flex-start; flex-wrap:wrap; margin:2rem 0;">
+
+<div style="display:flex; gap:1.5rem; justify-content:center; align-items:stretch; flex-wrap:nowrap; margin:2rem 0;">
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #383838; border-radius:6px; overflow:hidden; transition:all 0.2s;" onmouseover="this.style.borderColor='#A63030';this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.2)'" onmouseout="this.style.borderColor='#383838';this.style.transform='translateY(0)';this.style.boxShadow='none'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #383838; background:rgba(0,0,0,0.3);">Conference 1</div>
+    <div style="padding:1rem;">
+      <img src="confrence1.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #383838; border-radius:6px; overflow:hidden; transition:all 0.2s;" onmouseover="this.style.borderColor='#A63030';this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.2)'" onmouseout="this.style.borderColor='#383838';this.style.transform='translateY(0)';this.style.boxShadow='none'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #383838; background:rgba(0,0,0,0.3);">Conference 2</div>
+    <div style="padding:1rem;">
+      <img src="conference2.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #A63030; border-radius:6px; overflow:hidden; box-shadow:0 0 16px rgba(166,48,48,0.2); transition:all 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.35)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 0 16px rgba(166,48,48,0.2)'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #A63030; background:rgba(0,0,0,0.3);">Annotations</div>
+    <div style="padding:1rem;">
+      <img src="annotations.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+</div>
+
+</div>
+  <div class="accordion">
+    <div class="accordion-item">
+      <button class="accordion-trigger" onclick="toggleAcc(this)">
+        Notes Detail <span class="acc-icon">+</span>
+      </button>
+      <div class="accordion-body">
+        <div class="accordion-body-inner">
+          [ Add notes, observations, or key takeaways from your reading conferences here. ]
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ────────────────── STEP 3 ────────────────── -->
+<span class="anchor" id="step3"></span>
+<div class="section">
+  <div class="section-header">
+    <div class="step-badge">03</div>
+    <div class="section-title-group">
+      <div class="section-label">Step 3</div>
+      <div class="section-title">Mind Map &amp; Thesis</div>
+    </div>
+  </div>
+
+  <!-- Thesis -->
+  <div class="tag">Central Insight / Thesis</div>
+  <div style="background: var(--charcoal); border-left: 4px solid var(--red); padding: 1.5rem 2rem; margin-bottom: 3rem;">
+    <p style="font-family:'Crimson Pro',serif; font-size:1.3rem; line-height:1.7; color:var(--off-white);">
+      <em>Daunis' identity is shaped by the tension between cultural belonging, family expectations, and personal choice, revealing that identity is not about choosing one side but learning to exist within multiple worlds at once.</em>
+    </p>
+  </div>
+
+  <!-- Quotes -->
+  <span class="anchor" id="quotes"></span>
+  <div class="tag">Sub-Branch Quotes from the Book</div>
+
+  <!-- THEME 1: IDENTITY AS CONFLICT -->
+  <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--mid-gray);">
+    <div style="color: var(--red-bright); font-family: 'Bebas Neue', sans-serif; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;">Identity as Conflict</div>
+    
+    <div class="quote-block">
+      <blockquote>"Their push and pull on me has been a tug-of-war my entire life."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        The "tug-of-war" metaphor captures the constant tension between competing identities. This vivid language emphasizes how Daunis' identity is defined not by internal choice but by external forces pulling her in opposite directions. Identity becomes a battleground rather than a home.
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME 2: FAMILY = SUPPORT + PRESSURE -->
+  <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--mid-gray);">
+    <div style="color: var(--red-bright); font-family: 'Bebas Neue', sans-serif; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;">Family = Support + Pressure</div>
+    
+    <div class="quote-block">
+      <blockquote>"the Plan: Daunis Lorenza Fontaine, MD."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        Capitalizing it as "the Plan" makes it feel bigger and more inevitable—like it's already decided. Using her full name and title makes it feel official, official, like GrandMary has basically already written Daunis's future. When family pressure becomes this formal, it stops being advice and starts being a mandate.
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>"I pretended so well, and for so long, that her plan became my plan. Our plan."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        This is what's scary about pressure—eventually you can't tell the difference between what you want and what everyone else wants for you. The shift from "her plan" to "our plan" shows exactly how that happens. It's like Daunis starts believing the plan was always hers too.
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>"Mom pleaded with me to fill out the Lake State admissions form back in January as a birthday gift to her."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        "Pleaded" is such a heavy word—it's not a request, it's emotional leverage. And calling it a "gift to her mother"? That ties Daunis's future to her obligation to her mom. Her life choices become about proving her love instead of actually choosing what she wants.
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME 3: CULTURAL IDENTITY AS POWER -->
+  <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--mid-gray);">
+    <div style="color: var(--red-bright); font-family: 'Bebas Neue', sans-serif; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;">Cultural Identity as Power</div>
+    
+    <div class="quote-block">
+      <blockquote>"I am Anishinaabe. Since my first breath. Even before, when my new spirit traveled here."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        This moment is so powerful. She's not talking about documents or legal status—she's talking about something spiritual that goes back before she was even born. When she says "even before," she's claiming an identity that no system can take away because it's not something any institution gave her.
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>"I don't need a card to define me."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        She's literally rejecting the whole system in one sentence. She's saying "You don't get to define me with your card." It's a statement about power—identity is hers, and no institution can validate or invalidate it.
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>"being Anishinaabe and being an enrolled citizen weren't necessarily the same thing."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        This is the key distinction. You can be culturally and spiritually connected to your people without the government document. And that connection is real and valid—it's not less than what the system recognizes. Systems try to control who gets to count as what, but culture doesn't work that way.
+      </div>
+    </div>
+  </div>
+
+  <!-- THEME 4: BELONGING VS SYSTEMS -->
+  <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--mid-gray);">
+    <div style="color: var(--red-bright); font-family: 'Bebas Neue', sans-serif; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;">Belonging vs Systems</div>
+    
+    <div class="quote-block">
+      <blockquote>"It's hard when being Native means different things depending on who's asking and why."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        This quote haunts me. Different people want Daunis to be Native in different ways depending on what they need. For some people she's Native enough for the narrative they want, for others she'll never be Native enough. She's constantly being shaped by what people expect instead of getting to just be.
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>"And to some people, you'll never be Native enough."</blockquote>
+      <div class="analysis">
+        <strong style="color:var(--red-bright);font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;">Analysis:</strong><br>
+        This is the thing about systems—the goalpost keeps moving. No matter what you do or prove, it's never enough because the system isn't really designed to let you win. It's designed to keep you on the outside. Daunis can't escape this because the standards themselves are rigged.
+      </div>
+    </div>
+  </div>
+
+  <!-- Mind Map Image -->
+  <br>
+  <div class="tag">Mind Map</div>
+  
+<div style="display:flex; gap:1.5rem; justify-content:center; align-items:stretch; flex-wrap:nowrap; margin:2rem 0;">
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #383838; border-radius:6px; overflow:hidden; transition:all 0.2s;" onmouseover="this.style.borderColor='#A63030';this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.2)'" onmouseout="this.style.borderColor='#383838';this.style.transform='translateY(0)';this.style.boxShadow='none'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #383838; background:rgba(0,0,0,0.3);">Conference 1</div>
+    <div style="padding:1rem;">
+      <img src="1mindmap.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #383838; border-radius:6px; overflow:hidden; transition:all 0.2s;" onmouseover="this.style.borderColor='#A63030';this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.2)'" onmouseout="this.style.borderColor='#383838';this.style.transform='translateY(0)';this.style.boxShadow='none'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #383838; background:rgba(0,0,0,0.3);">Conference 2</div>
+    <div style="padding:1rem;">
+      <img src="2mindmap.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+  <div style="flex:1; background:#1C1C1C; border:1px solid #383838; border-radius:6px; overflow:hidden; box-shadow:0 0 16px rgba(166,48,48,0.2); transition:all 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 8px 24px rgba(166,48,48,0.35)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 0 16px rgba(166,48,48,0.2)'">
+    <div style="font-family:'Bebas Neue',sans-serif; font-size:0.85rem; letter-spacing:0.12em; color:#A63030; text-transform:uppercase; padding:0.75rem 1rem; border-bottom:1px solid #A63030; background:rgba(0,0,0,0.3);">Annotations</div>
+    <div style="padding:1rem;">
+      <img src="mindmap.jpg" style="width:100%; height:auto; display:block; object-fit:contain; border-radius:4px;">
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ────────────────── STEP 4 ────────────────── -->
+<!-- Final Piece -->
+<span class="anchor" id="piece"></span>
+<div class="tag">Original Writing Piece</div>
+<div class="writing-grid">
+  <div class="writing-text-area">
+    <h3>I Am Not Half</h3>
+    <p>
+      I used to think I was split down the middle—<br>
+      one side named for expectation,<br>
+      the other for something older than memory,<br>
+      something that did not need a name to exist.<br>
+      Like I had to choose which half deserved to stay.
+      <br><br>
+      But the beaver does not ask the river's permission.<br>
+      It builds anyway. It adapts.<br>
+      Dam by dam, it reshapes the world around it.<br>
+      Wisdom is not knowing everything—<br>
+      it is knowing how to move through both currents<br>
+      without being pulled apart by either.
+      <br><br>
+      The eagle does not choose one horizon.<br>
+      It circles. It holds the whole sky in its gaze.<br>
+      Love is not asking one part of yourself to disappear—<br>
+      it is learning to carry every piece of yourself<br>
+      without dropping any of them.
+      <br><br>
+      The buffalo does not shrink.<br>
+      It walks forward and the earth makes space.<br>
+      Respect is not asking for permission to belong—<br>
+      it is showing up anyway,<br>
+      solid and unhurried,<br>
+      until the ground accepts your weight.
+      <br><br>
+      The bear does not wait until fear is gone.<br>
+      It rises anyway, heavy with knowing.<br>
+      Bravery is not choosing the easier path—<br>
+      it is standing in the space between two worlds<br>
+      and refusing to pretend that space is a problem.
+      <br><br>
+      The Sabe does not soften truth to make it easier to swallow.<br>
+      It speaks, even when silence would be simpler.<br>
+      Honesty means this: my identity<br>
+      is not something others get to vote on.<br>
+      I am not their confusion to resolve.
+      <br><br>
+      The wolf does not forget the pack.<br>
+      Even alone on a ridge, it knows where it comes from.<br>
+      Humility is not shrinking—<br>
+      it is remembering that you are part of something<br>
+      that existed long before you arrived<br>
+      and will hold you even when you feel lost.
+      <br><br>
+      And the turtle—<br>
+      slow, deliberate, carrying its home on its back—<br>
+      does not rush truth into shape.<br>
+      It simply is.<br>
+      Truth does not need defending.<br>
+      It only needs to be lived.
+      <br><br>
+      So maybe I was never split at all.<br>
+      Maybe I was always this—<br>
+      layered, tangled, unfinished<br>
+      in the way that all real, growing things are.
+      <br><br>
+      Like Daunis, standing in two worlds,<br>
+      learning that standing between is not the same as belonging to neither.<br>
+      It means belonging to both.<br>
+      Fully. Without apology.
+      <br><br>
+      <strong>I am not half of anything.<br>
+      I am everything I have been given to carry.</strong>
+    </p>
+  </div>
+  <div>
+    <div class="evidence-area">
+      <h4 style="color: var(--red-bright); font-family: 'Bebas Neue', sans-serif; font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem;">Evidence & Notes</h4>
+      <textarea placeholder="Keep notes on your evidence here: sources, references, research, citations, or any supporting materials for your creative piece..." style="width: 100%; height: 300px; padding: 1rem; background: var(--black); color: var(--off-white); border: 2px dashed var(--mid-gray); border-radius: 4px; font-family: 'Crimson Pro', serif; font-size: 0.95rem; line-height: 1.6; resize: vertical;">Sources & Evidence:
+
+- Boulley, Angeline. Firekeeper's Daughter. Henry Holt and Company, 2021.
+  → Daunis's identity conflict between her Anishinaabe heritage and her non-Native world is the central tension of the novel and the direct inspiration for this poem's speaker.
+
+- The Seven Grandfather Teachings (Anishinaabe oral tradition):
+  Nibwaakaawin (Wisdom) → Beaver
+  Zaagi'idiwin (Love) → Eagle
+  Minaadendamowin (Respect) → Buffalo
+  Aakode'ewin (Bravery) → Bear
+  Gwayakwaadiziwin (Honesty) → Sabe
+  Dabaadendiziwin (Humility) → Wolf
+  Debwewin (Truth) → Turtle
+
+- Structural choice: Each stanza mirrors one Teaching. The animal does not just symbolize the Teaching — it performs it through action, so the lesson is shown rather than stated.
+
+- Thematic connection: The poem argues that identity is not confusion or being "split" — it is something layered and guided. This mirrors Daunis's arc across the novel as she learns to claim all parts of herself.</textarea>
+    </div>
+  </div>
+</div>
+
+<!-- Writing Process -->
+<br><br>
+<span class="anchor" id="drafts"></span>
+<div class="tag">Evidence of the Writing Process</div>
+
+<div class="timeline">
+  <div class="timeline-item">
+    <h4>Stage 1 — Idea Generation</h4>
+    <p>
+      Theme: Identity and belonging — specifically Daunis's experience of feeling "in-between" two worlds in Firekeeper's Daughter.<br><br>
+      Core conflict: The tension between the world that tells you who to be and the one that holds who you already are.<br><br>
+      Structural idea: Each stanza = one of the Seven Grandfather Teachings, paired with its animal. The animal would not just symbolize the teaching — it would act it out, so the lesson is shown, not stated.<br><br>
+      Animal — Teaching pairings planned:<br>
+      Beaver → Wisdom | Eagle → Love | Buffalo → Respect | Bear → Bravery | Sabe → Honesty | Wolf → Humility | Turtle → Truth<br><br>
+      Goal: Write a poem where the speaker is not lost between worlds, but actively learning who they are through cultural teachings — the same way Daunis does across the novel.
+    </p>
+    <br>
+  </div>
+
+  <div class="timeline-item">
+    <h4>Stage 2 — Draft 1</h4>
+    <p>
+      The first draft established the skeleton: one stanza per animal, a speaker who feels uncertain, and simple language. The goal was not polish — it was getting the idea on the page.<br><br>
+      <em>
+        I am split between two worlds / One tells me who to be / The other tells me who I am<br><br>
+        The beaver builds quietly / Teaching me to think / But I don't always listen<br><br>
+        The eagle flies above / Showing love and vision / But I feel stuck below<br><br>
+        The buffalo stands strong / Respecting everything / But I feel out of place<br><br>
+        The bear tells me to be brave / But I am scared<br><br>
+        The wolf reminds me I belong / But I don't always feel it<br><br>
+        The turtle carries truth / But I am still searching
+      </em>
+      <br><br>
+      What worked: The emotional conflict was clear. Each animal was present. The voice was honest.<br>
+      What needed work: The language was too simple. The animals felt like symbols, not actors. The ending felt unfinished rather than resolved.
+    </p>
+    <br>
+  </div>
+
+  <div class="timeline-item">
+    <h4>Stage 3 — Revision &amp; Feedback</h4>
+    <p>
+      Feedback received:<br>
+      — "Good ideas, but too simple — the language needs to work harder."<br>
+      — "The animals feel decorative. Make them do something. Show each one acting out the teaching."<br>
+      — "Identity conflict needs to feel more specific and personal, not general."<br>
+      — "The ending should feel like arrival, not just acceptance."<br><br>
+      Changes made:<br><br>
+      <strong>Animal agency:</strong> Each animal now performs its teaching through concrete action — the beaver builds, the eagle circles, the buffalo walks forward, the bear rises. The teaching is shown, not stated.<br><br>
+      <strong>Stronger imagery:</strong> Added physical detail: the buffalo making the earth "make space," the turtle "carrying its home on its back," the bear rising "heavy with knowing."<br><br>
+      <strong>Voice shift:</strong> The speaker moves from helpless observation ("but I am scared") to active reflection ("bravery is not choosing the easier path"). The tone becomes more confident and earned.<br><br>
+      <strong>Ending rewritten:</strong> The final lines were changed from resignation to arrival — the poem now ends with a declaration of self, not just an acceptance of complexity.<br><br>
+      <strong>Daunis connection deepened:</strong> Added the line "standing between is not the same as belonging to neither" — which directly mirrors a key tension in the novel.
+    </p>
+    <br>
+  </div>
+
+  <div class="timeline-item">
+    <h4>Stage 4 — Polished Final Draft</h4>
+    <p>
+      The final polish focused on line breaks, word choice, and emotional arc.<br><br>
+      <strong>Line breaks:</strong> Short, isolated lines were used to control pace and let key ideas land. Lines like "It simply is." and "Fully. Without apology." are deliberately alone on the line.<br><br>
+      <strong>Word precision:</strong> "Deliberate" replaced "slow" in the turtle stanza to carry more intentionality. "Heavy with knowing" replaced a weaker phrase to feel more physical and lived-in.<br><br>
+      <strong>Repetition as structure:</strong> Each stanza follows the same quiet arc — action → meaning → identity lesson. This gives the poem a ceremonial feeling that fits the cultural teachings it draws from.<br><br>
+      <strong>Tense shift:</strong> The opening ("I used to think") is past tense — this is reflection, not crisis. The closing shifts to present tense ("I am not half") to signal the speaker has arrived somewhere real.<br><br>
+      <strong>Tone:</strong> The poem avoids anger or bitterness. The voice stays grounded and quietly determined — because that is how the Teachings work. They don't rage. They guide.
+    </p>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ────────────────── STEP 5 ────────────────── -->
+<span class="anchor" id="step5"></span>
+<span class="anchor" id="reflection"></span>
+<div class="section">
+  <div class="section-header">
+    <div class="step-badge">05</div>
+    <div class="section-title-group">
+      <div class="section-label">Step 5</div>
+      <div class="section-title">Reflection &amp; Metacognition</div>
+    </div>
+  </div>
+
+  <div class="reflection-grid">
+    <div class="reflect-card">
+      <div class="icon">✅</div>
+      <h4>What Came Easily</h4>
+      <p>One thing I found easy in this assignment was making connections. I was able to clearly connect my poem to Firekeeper's Daughter, especially through the theme of identity and belonging. It was also easy to connect the Seven Grandfather Teachings and their animals to deeper meanings, which helped strengthen the message of my poem and make it more layered.</p>
+    </div>
+    <div class="reflect-card">
+      <div class="icon">⚠️</div>
+      <h4>What Was Challenging</h4>
+      <p>One thing I found challenging was withholding. I tend to explain too much instead of letting the imagery and symbolism speak for themselves. In my earlier drafts, I was more direct and less subtle, which made the poem feel less powerful. Learning to hold back and trust the reader to interpret meaning was difficult, but it helped improve the overall quality of my final piece.</p>
+    </div>
+    <div class="reflect-card">
+      <div class="icon">🎯</div>
+      <h4>Moving Forward</h4>
+      <p>To improve, I want to continue working on using stronger imagery and symbolism without over-explaining. I also want to practice being more intentional with word choice so that fewer words can carry deeper meaning. This will help me create more impactful writing that feels natural rather than forced.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+
+
+
+
+
+<!-- ────────────────── FOOTER ────────────────── -->
+<footer>
+  <strong>NBE3U Writing Portfolio</strong> &nbsp;·&nbsp; [ Tishan ] &nbsp;·&nbsp; [ Bhandari ] &nbsp;·&nbsp; [ 21/04/2026 ]
+  <br>
+  <button id="downloadPortfolioBtn" style="margin-top: 15px; background: var(--red-bright); color: var(--black); padding: 10px 20px; font-size: 13px; text-decoration: none; border-radius: 5px; border: none; font-weight: 600; letter-spacing: 0.05em; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='var(--red)'" onmouseout="this.style.background='var(--red-bright)'">⬇ Download Portfolio (with images)</button>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+  function triggerUpload(container) {
+    container.querySelector('input[type=file]').click();
+  }
+
+  function previewImage(input) {
+    const container = input.closest('.img-placeholder');
+    const img = container.querySelector('img');
+    if (input.files && input.files[0]) {
+      const reader = new FileReader();
+      reader.onload = e => {
+        const imageData = e.target.result;
+        img.src = imageData;
+        img.style.display = 'block';
+        img.width = 450;
+        img.height = 500;
+        container.querySelector('span.ph-icon').style.display = 'none';
+        container.querySelectorAll('span:not(.ph-icon)').forEach(s => s.style.display = 'none');
+        // Save to localStorage
+        if (container.id) {
+          localStorage.setItem(container.id, imageData);
+        }
+      };
+      reader.readAsDataURL(input.files[0]);
+    }
+  }
+
+  function loadSavedImages() {
+    const uploadIds = [
+      'upload_conference1',
+      'upload_conference2',
+      'upload_sticky_notes',
+      'upload_mindmap_draft1',
+      'upload_mindmap_draft2',
+      'upload_mindmap_final',
+      'upload_brainstorm',
+      'upload_draft1',
+      'upload_revision'
+    ];
+    
+    uploadIds.forEach(id => {
+      const savedImage = localStorage.getItem(id);
+      if (savedImage) {
+        const container = document.getElementById(id);
+        if (container) {
+          const img = container.querySelector('img');
+          img.src = savedImage;
+          img.style.display = 'block';
+          img.width = 450;
+          img.height = 500;
+          container.querySelector('span.ph-icon').style.display = 'none';
+          container.querySelectorAll('span:not(.ph-icon)').forEach(s => s.style.display = 'none');
+        }
+      }
+    });
+  }
+
+  // If no uploaded images exist, show simple default SVGs shipped with the site
+  function setDefaultImages() {
+    const defaults = {
+      'upload_conference1': 'simple1.svg',
+      'upload_conference2': 'simple2.svg',
+      'upload_sticky_notes': 'simple3.svg',
+      'upload_mindmap_draft1': 'simple2.svg',
+      'upload_mindmap_draft2': 'simple3.svg',
+      'upload_mindmap_final': 'simple1.svg'
+    };
+    Object.keys(defaults).forEach(id => {
+      const container = document.getElementById(id);
+      if (!container) return;
+      const img = container.querySelector('img');
+      const saved = localStorage.getItem(id);
+      const savedRef = localStorage.getItem(id + '_ref');
+      if (savedRef && img && !saved) {
+        // If a filename/path was saved previously, apply it
+        applyRefToImg(savedRef, img, container);
+      }
+      if (!saved && !savedRef && img && !img.src) {
+        applyRefToImg(defaults[id], img, container);
+        container.classList.add('default');
+      }
+    });
+  }
+
+  // Apply a filename/path ref to an image element
+  function applyRefToImg(ref, img, container) {
+    if (!ref) return;
+    let src = ref;
+    if (!/^(data:|https?:|\/|\.\/|images\/)/.test(ref)) src = './' + ref;
+    img.src = src;
+    img.style.display = 'block';
+    img.width = 450;
+    img.height = 500;
+    const ph = container.querySelector('span.ph-icon'); if (ph) ph.style.display = 'none';
+    container.querySelectorAll('span:not(.ph-icon)').forEach(s => s.style.display = 'none');
+  }
+
+  // Called when the user types a filename/path into the text input
+  function applyImageRef(input) {
+    const container = input.closest('.img-placeholder');
+    if (!container) return;
+    const id = container.id;
+    const img = container.querySelector('img');
+    const val = input.value && input.value.trim();
+    if (!val) return;
+    applyRefToImg(val, img, container);
+    try { localStorage.setItem(id + '_ref', val); } catch (e) { /* ignore */ }
+  }
+
+  // Load saved images when page loads
+  window.addEventListener('DOMContentLoaded', loadSavedImages);
+  window.addEventListener('DOMContentLoaded', setDefaultImages);
+
+  // Download portfolio as ZIP with images
+  document.getElementById('downloadPortfolioBtn').addEventListener('click', async function() {
+    const zip = new JSZip();
+    const uploadIds = [
+      'upload_conference1',
+      'upload_conference2',
+      'upload_sticky_notes',
+      'upload_mindmap_draft1',
+      'upload_mindmap_draft2',
+      'upload_mindmap_final',
+      'upload_brainstorm',
+      'upload_draft1',
+      'upload_revision'
+    ];
+    
+    let imageCount = 0;
+    
+    // Add images to ZIP
+    for (const id of uploadIds) {
+      const savedImage = localStorage.getItem(id);
+      if (savedImage) {
+        imageCount++;
+        const base64Data = savedImage.split(',')[1];
+        zip.file(`images/${id}.png`, base64Data, { base64: true });
+      }
+    }
+    
+    // Create updated HTML with local image references
+    let htmlContent = document.documentElement.outerHTML;
+    uploadIds.forEach(id => {
+      const imgElement = document.querySelector(`#${id} img`);
+      if (imgElement && imgElement.src && imgElement.src.startsWith('data:')) {
+        htmlContent = htmlContent.replace(new RegExp(`alt="${id.replace(/_/g, ' ')}"`, 'g'), `src="images/${id}.png" alt="${id.replace(/_/g, ' ')}"`);
+      }
+    });
+    
+    // Add HTML files to ZIP
+    zip.file('base.html', htmlContent);
+    zip.file('styles.css', document.querySelector('link[href="styles.css"]').outerHTML);
+    zip.file('vocab-extended.html', await fetch('vocab-extended.html').then(r => r.text()));
+    
+    // Generate and download ZIP
+    const blob = await zip.generateAsync({ type: 'blob' });
+    const url = window.URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'NBE-Writing-Portfolio.zip';
+    document.body.appendChild(a);
+    a.click();
+    window.URL.revokeObjectURL(url);
+    document.body.removeChild(a);
+    
+    alert(`Portfolio downloaded! ${imageCount} images included.`);
+  });
+
+
+  // Highlight nav link on scroll
+  const sections = document.querySelectorAll('[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY + 80 >= s.offsetTop) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--red-bright)' : '';
+    });
+  });
+
+  // ── FLOATING BUBBLE CANVAS ──
+  const bubCanvas = document.getElementById('bubble-canvas');
+  const bCtx = bubCanvas.getContext('2d');
+
+  function resizeBub() {
+    bubCanvas.width = window.innerWidth;
+    bubCanvas.height = window.innerHeight;
+  }
+  resizeBub();
+  window.addEventListener('resize', resizeBub);
+
+  const COLORS = [[140,32,32],[92,20,20],[166,48,48],[60,14,14],[200,60,50],[80,16,16]];
+
+  class Bubble {
+    constructor() { this.reset(true); }
+    reset(fromBottom = false) {
+      const W = bubCanvas.width, H = bubCanvas.height;
+      this.r = 8 + Math.random() * 38;
+      this.x = this.r + Math.random() * (W - this.r * 2);
+      this.y = fromBottom ? H + this.r + Math.random() * 200 : H + this.r;
+      this.vy = -(0.25 + Math.random() * 0.7);
+      this.vx = (Math.random() - 0.5) * 0.35;
+      this.wobble = Math.random() * Math.PI * 2;
+      this.wobbleSpeed = 0.015 + Math.random() * 0.025;
+      this.wobbleAmp = 0.5 + Math.random() * 1.5;
+      this.alpha = 0.12 + Math.random() * 0.28;
+      this.color = COLORS[Math.floor(Math.random() * COLORS.length)];
+      this.squish = 0.85 + Math.random() * 0.3;
+      this.highlight = Math.random() > 0.45;
+      this.splat = false; this.splatAlpha = 0; this.splatR = this.r;
+    }
+    update() {
+      if (this.splat) { this.splatAlpha -= 0.025; this.splatR += 2.5; return; }
+      this.wobble += this.wobbleSpeed;
+      this.x += this.vx + Math.sin(this.wobble) * this.wobbleAmp;
+      this.y += this.vy;
+      const W = bubCanvas.width;
+      if (this.x - this.r < 0 || this.x + this.r > W) this.vx *= -1;
+      if (this.y + this.r < 0) {
+        if (Math.random() < 0.5) { this.splat = true; this.splatAlpha = this.alpha * 1.5; this.splatR = this.r; this.y = this.r * 0.2; }
+        else { this.reset(); }
+      }
+    }
+    draw() {
+      const [r,g,b] = this.color;
+      if (this.splat) {
+        if (this.splatAlpha <= 0) return;
+        bCtx.save(); bCtx.globalAlpha = Math.max(0, this.splatAlpha);
+        bCtx.beginPath(); bCtx.ellipse(this.x, this.y, this.splatR*1.6, this.splatR*0.35, 0, 0, Math.PI*2);
+        bCtx.fillStyle = `rgb(${r},${g},${b})`; bCtx.fill(); bCtx.restore(); return;
+      }
+      bCtx.save(); bCtx.globalAlpha = this.alpha;
+      bCtx.beginPath(); bCtx.ellipse(this.x, this.y, this.r, this.r*this.squish, 0, 0, Math.PI*2);
+      bCtx.fillStyle = `rgb(${r},${g},${b})`; bCtx.fill();
+      bCtx.strokeStyle = `rgba(${Math.min(255,r+60)},${Math.min(255,g+30)},${Math.min(255,b+30)},0.55)`; bCtx.lineWidth = 1.5; bCtx.stroke();
+      if (this.highlight) {
+        bCtx.globalAlpha = this.alpha * 0.7;
+        bCtx.beginPath(); bCtx.ellipse(this.x - this.r*0.28, this.y - this.r*0.3, this.r*0.28, this.r*0.18, -0.5, 0, Math.PI*2);
+        bCtx.fillStyle = 'rgba(255,200,190,0.55)'; bCtx.fill();
+      }
+      bCtx.restore();
+    }
+  }
+
+  const bubbles = Array.from({ length: 26 }, () => new Bubble());
+  let lastSpawn = 0;
+  function bubLoop(t) {
+    requestAnimationFrame(bubLoop);
+    bCtx.clearRect(0, 0, bubCanvas.width, bubCanvas.height);
+    if (t - lastSpawn > 900 + Math.random() * 600) {
+      lastSpawn = t; bubbles.push(new Bubble());
+      if (bubbles.length > 40) bubbles.splice(0, 1);
+    }
+    for (const b of bubbles) { b.update(); b.draw(); }
+    bubbles.forEach((b, i) => { if (b.splat && b.splatAlpha <= 0) bubbles[i] = new Bubble(); });
+  }
+  requestAnimationFrame(bubLoop);
+
+  // Prevent copying and cutting
+  document.addEventListener('copy', (e) => {
+    e.preventDefault();
+    return false;
+  });
+  document.addEventListener('cut', (e) => {
+    e.preventDefault();
+    return false;
+  });
+  document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+    return false;
+  });
+
+  // Cursor reverted to system default
+</script>
+</body>
+</html>
